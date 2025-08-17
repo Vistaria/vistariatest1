@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vistaria Solutions | Empowering Your Business</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="img/logo.png">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Transforming Businesses with Innovative IT & Digital Solutions.">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Vistaria Solutions | Empowering Your Business">
+    <meta property="og:description" content="Transforming Businesses with Innovative IT & Digital Solutions.">
+    <meta property="og:image" content="https://www.vistariasolutions.com/img/software-implementation.jpg">
+    <meta property="og:url" content="https://www.vistariasolutions.com/">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Vistaria Solutions | Empowering Your Business">
+    <meta name="twitter:description" content="Transforming Businesses with Innovative IT & Digital Solutions.">
+    <meta name="twitter:image" content="https://www.vistariasolutions.com/img/software-implementation.jpg">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="canonical" href="https://www.vistariasolutions.com/">
+    <script src="script.js"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- WhatsApp Floating Button -->
+<a id="whatsappButton" class="whatsapp-button">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+    <!-- Navigation Bar -->
+    <div class="header">
+        <nav>
+            <img src="img/Vistaria Solutions Pvt Ltd (2).jpg" class="responsive-image" alt="Vistaria Solutions Logo">
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">☰</label>
+            <ul class="menu">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#services">SERVICES</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#contact">CONTACT US</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.getElementById('menu-toggle');
+            const menuLinks = document.querySelectorAll('.menu a');
+
+            menuLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    menuToggle.checked = false;
+                });
+            });
+
+            document.addEventListener('click', function(e) {
+                if (!e.target.closest('nav')) {
+                    menuToggle.checked = false;
+                }
+            });
+        });
+    </script>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="home-content">
+            <h1>Solutions Beyond Expectations</h1>
+            <p>Unlock the power of Solutions</p>
+            <a href="#services" class="btn">View Services</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <img src="img/software-implementation.jpg" alt="About Us Image">
+            <div class="about-text">
+                <h2>Your Trusted Partner</h2>
+                <h3>Empowering Businesses with Excellence</h3>
+                <p>Delivering comprehensive solutions tailored to meet your business needs. Located in Colombo, Sri Lanka, our expert team provides services including accounting, POS software, web development, and digital marketing. Partner with us to transform your business success.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="products">
+            <!-- Service 1 -->
+            <div class="box">
+                <img src="img/ERP.jpg">
+                <div class="point">
+                    <h2>ERP Software Solutions</h2>
+                    <ul>
+                        <li>Data Migration</li>
+                        <li>System Installation</li>
+                        <li>Training & Support</li>
+                        <li>Go-Live Support</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="box">
+                <img src="img/WEB DEV.jpg">
+                <div class="point">
+                    <h2>Website Development</h2>
+                    <ul>
+                        <li>Secure & Fast Websites</li>
+                        <li>E-Commerce Solutions</li>
+                        <li>SEO & Responsive Design</li>
+                        <li>Custom Design</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="box">
+                <img src="img/DM.jpg">
+                <div class="point">
+                    <h2>Digital Marketing</h2>
+                    <ul>
+                        <li>SEO Optimization</li>
+                        <li>Social Media Marketing</li>
+                        <li>Content Marketing</li>
+                        <li>Paid Ads</li>
+                    </ul>
+                </div>
+            </div>
+             <!-- Service 4 -->
+        <div class="box">
+            <img src="img/BK.jpg">
+            <div class="point">
+                <h2>Bookkeeping Services</h2>
+                <ul>
+                    <li>Charts of Accounts Setup</li>
+                    <li>Invoices Sorting and Journal Entries</li>
+                    <li>Bank Reconciliation</li>
+                    <li>Ledgers & Subledgers</li>
+                    <li>Monthly/Quarterly Financial Statements</li>
+                    <li>Familiar with QuickBooks, Busy Software</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="box">
+            <img src="img/INVENTORY.jpg">
+            <div class="point">
+                <h2>Inventory Management Solutions</h2>
+                <ul>
+                    <li>ERP-Based Inventory Management Systems</li>
+                    <li>Inventory Reporting and Analytics</li>
+                    <li>Physical Inventory Counts</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="box">
+            <img src="img/OFFICE EQUIPMENT.jpg">
+            <div class="point">
+                <h2>Office Equipment Supply</h2>
+                <ul>
+                    <li>Advanced Point of Sale Systems</li>
+                    <li>Networking Equipment (Routers, Switches)</li>
+                    <li>Computer Accessories (Keyboard, Monitors, etc.)</li>
+                    <li>Printers & Scanners</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Service 7 -->
+        <div class="box">
+            <img src="img/NETWORKING AND HARWARE.jpg">
+            <div class="point">
+                <h2>Networking & Hardware Configuration</h2>
+                <ul>
+                    <li>Network Setup & Optimization</li>
+                    <li>Support & Troubleshooting</li>
+                    <li>Hardware Configuration & Repairs</li>
+                    <li>Security Solutions</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+            <!-- More services (copy-paste pattern as above) -->
+
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonial-section">
+        <div class="testimonial-container">
+            <h2 class="section-title">Customer Feedback</h2>
+            <div class="testimonial-slider">
+                <div class="slider-container" id="slider">
+                    <!-- Testimonial Cards -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <img src="img/customer-Jether.jpg" alt="Client" class="client-image">
+                            <h3 class="client-name">Ms Samanthika Perera</h3>
+                            <p class="client-role">Director, Jather Pharmaceutical</p>
+                            <p class="testimonial-text">"Services are Very good!!"</p>
+                            <div class="rating">⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <!-- Add more testimonial cards -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <img src="img/Darshini.JPG" alt="Client" class="client-image">
+                            <h3 class="client-name">Ms Dharshini</h3>
+                            <p class="client-role">Director, Lumizo Pvt Ltd</p>
+                            <p class="testimonial-text">"Thank you for your prompt & efficient service."</p>
+                            <div class="rating">⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <img src="img/althaf ahamed.jpg" alt="Client" class="client-image">
+                            <h3 class="client-name">Mr Althaf Ahamed</h3>
+                            <p class="client-role">Director, RHS Pvt Ltd</p>
+                            <p class="testimonial-text">"Vistaria Solutions provided us with excellent support throughout the ERP implementation. Highly recommended"</p>
+                            <div class="rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <img src="img/RM.JPG" alt="Client" class="client-image">
+                            <h3 class="client-name">Mr Riyas Mohamed</h3>
+                            <p class="client-role">Director, Clickpoint Pvt Ltd</p>
+                            <p class="testimonial-text">"Great customer service, satisfied "</p>
+                            <div class="rating">⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                     
+                </div>
+                <div class="slider-nav">
+                    <button class="nav-button prev" onclick="slide(-1)">←</button>
+                    <button class="nav-button next" onclick="slide(1)">→</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        let currentSlide = 0;
+        const slider = document.getElementById('slider');
+        const cards = document.querySelectorAll('.testimonial-card');
+
+        function slide(direction) {
+            currentSlide = (currentSlide + direction + cards.length) % cards.length;
+            const cardWidth = cards[0].offsetWidth;
+            slider.style.transform = `translateX(-${currentSlide * cardWidth}px)`;
+        }
+    </script>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h1>Connect with Us for Expert Solutions</h1>
+        <h3>Get in Touch</h3>
+        <div class="contact-container">
+            <div class="contact-details">
+                <div class="contact-card">
+                    <i class="fas fa-phone-alt"></i>
+                    <a href="tel:+94769028900">+94 769 028 900</a>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:info@vistariasolutions.com">info@vistariasolutions.com</a>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://maps.app.goo.gl/dZDobgBoVtRE8cgaA" target="_blank">No.130 ,1st Floor, Lincoln's Inn Court, Hulftsdorp St, Colombo - 01200</a>
+                </div>
+            </div>
+
+            <div class="map-container" style="
+    width:100%;
+    max-width:400px;
+    margin:auto;
+    border-radius:10px;
+    overflow:hidden;
+">
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63315.60511491822!2d79.846016!3d6.934511!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae2595c2a65a0bb%3A0xXXXXXXXXXXXXXXX!2sVistaria%20Solutions!5e0!3m2!1sen!2slk!4v1700000000000!5m2!1sen!2slk" 
+        width="100%" 
+        height="300" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <h2>Vistaria Solutions</h2>
+                <p>No.130 ,1st Floor, Lincoln's Inn Court, Hulftsdorp St, Colombo - 01200, Sri Lanka</p>
+                <p>Contact: +94 769 028 900</p>
+            </div>
+            <div class="footer-social">
+                <p>Follow Us:</p>
+                <a href="https://www.instagram.com/vistaria_solutions" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="https://lk.linkedin.com/company/vistaria-solutions-pvt-ltd" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.facebook.com/share/1EKFZEvbU8/" target="_blank" class="social-icon"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+    <footer style="background:#005bb5; text-align:center; padding:20px; font-size:14px; color:#ddd;">
+    <p>
+        Copyright © <span id="year"></span> Vistaria Solutions Pvt Ltd, All Rights Reserved.  
+        Designed & Developed by <a href="https://vistariasolutions.com" style="color:#f5f6f8; text-decoration:none;">Vistaria Solutions</a>
+    </p>
+</footer>
+
+<script>
+    // Auto update year
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+
+</body>
+
+</html>
